@@ -1,0 +1,28 @@
+div{
+   list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  
+}
+.css-1tch7cl-MuiTypography-root {
+   width: 300px !important;
+   margin: 20px !important;
+   text-align:center !important
+}
+.css-504xug-MuiButtonGroup-root .MuiButtonGroup-grouped{ 
+     color: black !important;
+     margin-right:10px !important;
+   }
+  
+   .css-74d805-MuiButtonBase-root-MuiButton-root{    
+       border-color: black !important;
+     
+   }
+   .css-75uvui-MuiButtonGroup-root .MuiButtonGroup-grouped{
+      color: black !important;
+     margin-right:50 !important;
+   }
+   

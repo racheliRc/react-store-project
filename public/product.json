@@ -1,0 +1,370 @@
+[
+    {
+        "id": 10032,
+        "name": " עגילים שושנה",
+        "description": "",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag8.png",
+        "price": 589
+    },
+    {
+        "id": 18804,
+        "name": "  עגילי חישוק דאבל",
+        "description": "",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag7.png",
+        "price": 426
+    },
+    {
+        "id": 10032,
+        "name": " עגילים חישוק עם פנינה",
+        "description": "",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag6.png",
+        "price": 515
+    },
+    {
+        "id": 19926,
+        "name": "צ'ארמס כתר",
+        "description": "",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch9.png",
+        "price": 144
+    },
+    {
+        "id": 10032,
+        "name": " טבעת חריטה פנדורה",
+        "description": "טבעת ",
+        "category": "טבעות",
+        "img": "../src/assets/images/t4.png",
+        "price": 399
+    },
+    {
+        "id": 10472,
+        "name": " טבעת מלייאנה",
+        "description": "",
+        "category": "טבעות",
+        "img": "../src/assets/images/t5.png",
+        "price": 495
+    },
+    {
+        "id": 11696,
+        "name": " טבעת כפולה",
+        "description": "",
+        "category": "טבעות",
+        "img": "../src/assets/images/t11.png",
+        "price": 388
+    },
+    {
+        "id": 33025,
+        "name": " טבעת אקוורל",
+        "description": "",
+        "category": "טבעות",
+        "img": "../src/assets/images/t6.png",
+        "price": 680
+    },
+    {
+        "id": 10472,
+        "name": " טבעת חישוק",
+        "description": "",
+        "category": "טבעות",
+        "img": "../src/assets/images/t7.png",
+        "price": 495
+    },
+    {
+        "id": 10472,
+        "name": " טבעת דיימונד",
+        "description": "",
+        "category": "טבעות",
+        "img": "../src/assets/images/t8.png",
+        "price": 555
+    },
+    {
+        "id": 28756,
+        "name": " צמיד פתוח",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z2.png",
+        "price": 340
+    },
+    {
+        "id": 20114,
+        "name": " צמיד טניס עם סוגר לב",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z3.png",
+        "price": 410
+    },
+    {
+        "id": 19623,
+        "name": " צמיד שזור שטוח",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z4.png",
+        "price": 379
+    },
+    {
+        "id": 20098,
+        "name": " צמיד קשיח אלגנטי",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z5.png",
+        "price": 468
+    },
+    {
+        "id": 15701,
+        "name": " צמיד מרינדה",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z6.png",
+        "price": 399
+    },
+    {
+        "id": 18557,
+        "name": "צמיד חוליות עם פנינים",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z7.png",
+        "price": 410
+    },
+    {
+        "id": 13560,
+        "name": "צמיד דיסני לילדות",
+        "description": "",
+        "category": "צמידים",
+        "img": "../src/assets/images/z8.png",
+        "price": 326
+    },
+    {
+        "id": 104863,
+        "name": "שרשרת אבן כחולה",
+        "description": "שרשרת תליון אבן כחולה",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh1.png",
+        "price": 230
+    },
+    {
+        "id": 156904,
+        "name": "עגיל צמוד",
+        "description": "עגיל צמוד כסף נוצץ",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag1.png",
+        "price": 179
+    },
+    {
+        "id": 12045,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch1.png",
+        "price": 189
+    },
+    {
+        "id": 10781,
+        "name": "צמיד קשיח חלק",
+        "description": "צמיד חלק ",
+        "category": "צמידים",
+        "img": "../src/assets/images/z1.png",
+        "price": 360
+    },
+    {
+        "id": 10789,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch2.png",
+        "price": 113
+    },
+    {
+        "id": 17589,
+        "name": "סוגר בטחון",
+        "description": "צ'ארמס לב מבריק",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch3.png",
+        "price": 255
+    },
+    {
+        "id": 25989,
+        "name": "עגיל צמוד",
+        "description": "צ'ארמס לב מבריק",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag2.png",
+        "price": 326
+    },
+    {
+        "id": 20569,
+        "name": "שרשרת פנינה",
+        "description": "צ'ארמס לב מבריק",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh2.png",
+        "price": 113
+    },
+    {
+        "id": 22587,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "טבעות",
+        "img": "../src/assets/images/t1.png",
+        "price": 113
+    },
+    {
+        "id": 11147,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh5.png",
+        "price": 113
+    },
+    {
+        "id": 16721,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "טבעות",
+        "img": "../src/assets/images/t2.png",
+        "price": 113
+    },
+    {
+        "id": 18824,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag3.png",
+        "price": 113
+    },
+    {
+        "id": 11157,
+        "name": " עגילים חישוק משובץ",
+        "description": "עגיל חישוק משובץ",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag4.png",
+        "price": 417
+    },
+    {
+        "id": 11116,
+        "name": " צ'ארמס MOM",
+        "description": "עגיל חישוק משובץ",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch10.png",
+        "price": 412
+    },
+    {
+        "id": 20314,
+        "name": "טבעת גל ",
+        "description": "עגיל חישוק משובץ",
+        "category": "טבעות",
+        "img": "../src/assets/images/ag9.png",
+        "price": 396
+    },
+    {
+        "id": 20584,
+        "name": " טבעת זוג פנינים",
+        "description": "עגיל חישוק משובץ",
+        "category": "טבעות",
+        "img": "../src/assets/images/t9.png",
+        "price": 530
+    },
+    {
+        "id": 19952,
+        "name": " טבעת שובל",
+        "description": "עגיל חישוק משובץ",
+        "category": "טבעות",
+        "img": "../src/assets/images/t10.png",
+        "price": 306
+    },
+    {
+        "id": 23080,
+        "name": "שרשרת מפתח ",
+        "description": "עגיל חישוק משובץ",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh8.png",
+        "price": 519
+    },
+    {
+        "id": 17277,
+        "name": "צמיד רך",
+        "description": "עגיל חישוק משובץ",
+        "category": "צמידים",
+        "img": "../src/assets/images/z9.png",
+        "price": 360
+    },
+    {
+        "id": 14985,
+        "name": "צמיד חוליות",
+        "description": "עגיל חישוק משובץ",
+        "category": "צמידים",
+        "img": "../src/assets/images/z10.png",
+        "price": 399
+    },
+    {
+        "id": 19196,
+        "name": "צ'ארמס קניות",
+        "description": "צ'ארמס תליון תיק קניות",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch5.png",
+        "price": 290
+    },
+    {
+        "id": 25048,
+        "name": "טבעת לב שחורה",
+        "description": "צ'ארמס לב מבריק",
+        "category": "טבעות",
+        "img": "../src/assets/images/t3.png",
+        "price": 522
+    },
+    {
+        "id": 11474,
+        "name": "תליון פרפר כחול",
+        "description": "צ'ארמס לב מבריק",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch7.png",
+        "price": 304
+    },
+    {
+        "id": 11268,
+        "name": "שרשרת חוליות לבבות",
+        "description": "צ'ארמס לב מבריק",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh4.png",
+        "price": 455
+    },
+    {
+        "id": 10473,
+        "name": "צ'ארמס לב",
+        "description": "צ'ארמס לב פנדורה",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch6.png",
+        "price": 176
+    },
+    {
+        "id": 12343,
+        "name": "עגילי חישוק לב",
+        "description": "צ'ארמס לב מבריק",
+        "category": "עגילים",
+        "img": "../src/assets/images/ag5.png",
+        "price": 288
+    },
+    {
+        "id": 10872,
+        "name": "שרשרת בייסיק",
+        "description": "צ'ארמס לב מבריק",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh6.png",
+        "price": 503
+    },
+    {
+        "id": 14689,
+        "name": "שרשרת בטחון חוליות",
+        "description": "צ'ארמס לב מבריק",
+        "category": "צארמס",
+        "img": "../src/assets/images/ch8.png",
+        "price": 266
+    },
+    {
+        "id": 10589,
+        "name": "שרשרת חלק מסט",
+        "description": "צ'ארמס לב מבריק",
+        "category": "שרשראות",
+        "img": "../src/assets/images/sh7.png",
+        "price": 113
+    }
+]
